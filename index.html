@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#11111b">
-  <meta name="description" content="和你一起倒数 2028，在新的一年写下心愿，向热爱出发。">
-  <title>你好，2028 — 新年快乐</title>
+  <meta name="description" content="和你一起倒数 2027，在新的一年写下心愿，向热爱出发。">
+  <title>你好，2027 — 新年快乐</title>
   <style>
     :root {
       color-scheme: dark;
@@ -128,9 +128,9 @@
   <canvas class="sky" aria-hidden="true"></canvas>
   <div class="page">
     <header class="topbar">
-      <a class="brand" href="#top" aria-label="你好，2028，返回顶部">
+      <a class="brand" href="#top" aria-label="你好，2027，返回顶部">
         <span class="brand-mark" aria-hidden="true">J</span>
-        <span>新年序章 <span aria-hidden="true">·</span> 2028</span>
+        <span>新年序章 <span aria-hidden="true">·</span> 2027</span>
       </a>
       <a class="top-link" href="#wishes">写下心愿 <span aria-hidden="true">↗</span></a>
     </header>
@@ -138,10 +138,10 @@
     <main id="top">
       <section class="hero" aria-labelledby="hero-title">
         <span class="eyebrow">A NEW BEGINNING</span>
-        <h1 id="hero-title">你好，<span>2028</span></h1>
+        <h1 id="hero-title">你好，<span>2027</span></h1>
         <p class="lead">把旧日温柔收藏，把新的故事慢慢展开。</p>
         <p class="countdown-label" id="countdown-label" aria-live="polite">距离新年还有</p>
-        <div class="countdown" aria-label="距离 2028 年还有">
+        <div class="countdown" aria-label="距离 2027 年还有">
           <div class="time-unit"><span class="time-value" id="days">000</span><span class="time-name">天</span></div>
           <span class="time-separator" aria-hidden="true">:</span>
           <div class="time-unit"><span class="time-value" id="hours">00</span><span class="time-name">时</span></div>
@@ -182,8 +182,8 @@
           </article>
         </div>
         <form class="wish-form" id="wish-form">
-          <label for="wish-input" class="visually-hidden" style="position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0">写下你给 2028 年的心愿</label>
-          <input class="wish-input" id="wish-input" name="wish" maxlength="60" placeholder="写下一句，送给 2028 年的自己…" autocomplete="off">
+          <label for="wish-input" class="visually-hidden" style="position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0">写下你给 2027 年的心愿</label>
+          <input class="wish-input" id="wish-input" name="wish" maxlength="60" placeholder="写下一句，送给 2027 年的自己…" autocomplete="off">
           <button class="button button-primary" type="submit">收藏这份心愿 <span aria-hidden="true">✦</span></button>
         </form>
         <p class="wish-result" id="wish-result" aria-live="polite"></p>
@@ -192,14 +192,14 @@
 
     <footer class="footer">
       <span>愿每一次出发，都有星光相伴。</span>
-      <span>新年快乐 · 2028</span>
+      <span>新年快乐 · 2027</span>
     </footer>
   </div>
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
   <script>
     (() => {
-      const target = new Date(2028, 0, 1, 0, 0, 0).getTime();
+      const target = new Date(2027, 0, 1, 0, 0, 0).getTime();
       const parts = {
         days: document.getElementById('days'),
         hours: document.getElementById('hours'),
@@ -248,7 +248,7 @@
       });
 
       document.getElementById('share-button').addEventListener('click', async () => {
-        const shareData = { title: '你好，2028 — 新年快乐', text: '把旧日温柔收藏，把新的故事慢慢展开。', url: window.location.href };
+        const shareData = { title: '你好，2027 — 新年快乐', text: '把旧日温柔收藏，把新的故事慢慢展开。', url: window.location.href };
         if (navigator.share) {
           try {
             await navigator.share(shareData);
